@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DocumentProcessingService_Api/DocumentProcessingService_Api.csproj" />
+  <Project Path="DocumentProcessingService_Application/DocumentProcessingService_Application.csproj" Id="a54752ea-7279-4f91-8a12-2c4167dbdd62" />
+  <Project Path="DocumentProcessingService_Domain'/DocumentProcessingService_Domain.csproj" Id="346a8f44-2b63-415f-ad56-5387df74e190" />
+  <Project Path="DocumentProcessingService_Dto/DocumentProcessingService_Dto.csproj" Id="6379dec7-5ac9-4b4a-8f55-b5b59b94b7b6" />
+  <Project Path="DocumentProcessingService_Infra/DocumentProcessingService_Infra.csproj" Id="8a89a285-b005-44b0-8198-1edb00b67e54" />
+</Solution>
